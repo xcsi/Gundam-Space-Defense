@@ -1,47 +1,118 @@
-# Gundam: Space Defense (CS526, version 3.0)
+# GUNDAM — Space Defense
 
-A 2D vertical space shooter for Android, written in Java with XML layouts.
-You fly the team's original Kenney fighter, destroy waves of drones, gunships and a
-mothership, collect hull repairs, shields and rapid fire, and save your score
-to a local leaderboard.
+**Take control. Fight the invasion. Survive the next wave.**
 
-## Build and run
+Gundam is a 2D arcade space shooter for Android, inspired by classic space combat games. Dodge incoming attacks, destroy enemy formations, collect power-ups, and fight your way through increasingly challenging levels.
 
-1. Android Studio (tested with 2026.1.3 "Quail 3") → **File › Open** → choose this `Gundam` folder.
-2. Let Gradle Sync finish. The project uses the same toolchain as the course lab projects:
-   Gradle 9.5.0 (wrapper included), Android Gradle Plugin 9.3.3, compileSdk/targetSdk 37, minSdk 24, Java 11.
-3. Pick an emulator or phone and press **Run ▶**.
-4. Unit tests: open `app/src/test/java/.../GameEngineTest.java` and press the green run arrow,
-   or run `gradlew test` in a terminal.
+Every battle is a chance to beat your high score.
 
-Do not copy `local.properties` between computers; Android Studio creates it with your own SDK path.
+## Game Features
 
-## What is where
-
-| Folder | Contents |
-|---|---|
-| `app/src/main/java/com/example/gundam/` | Activities, the Canvas `GameView`, renderers, sound, settings |
-| `app/src/main/java/com/example/gundam/game/` | The game rules in plain Java (no Android classes) |
-| `app/src/main/java/com/example/gundam/data/` | Room database: entity, DAO, database |
-| `app/src/main/res/` | XML layouts, drawables, the original sprites, sounds, font |
-| `app/src/test/` | JUnit tests for the game rules |
-| `docs/` | Team guide, architecture, lab mapping, testing report, report corrections, assets |
-| `tools/` | Scripts used to trace sprites, generate the extra sounds and simulate balance |
-| `apk/` | Debug APK built in Android Studio on the team PC |
-| `original_assets/` | Untouched copy of the original desktop game's images, sounds, font and help text |
+- **Space Combat:** Battle enemy spaceships and powerful bosses.
+- **Free Movement:** Navigate the battlefield in multiple directions.
+- **Automatic Shooting:** Focus on movement and survival.
+- **Progressive Difficulty:** Face increasingly challenging enemy waves.
+- **Power-ups:** Collect shields, health, and rapid-fire upgrades.
+- **Difficulty Modes:** Easy, Normal, and Hard.
+- **Local Leaderboard:** Save scores and challenge your personal best.
+- **Offline Gameplay:** No internet connection or account required.
+- **Custom Settings:** Personalize your gameplay experience.
+- **Responsive Interface:** Designed for Android phones and tablets.
 
 ## Controls
 
-Touch anywhere and drag: the ship moves by the same distance as your finger, so the finger never
-covers the ship. Firing is automatic. Pause with the button at the top right, the Back
-gesture, or **P / Esc** on an emulator keyboard (arrow keys or WASD also fly the ship).
+| Action            | Control              |
+| ----------------- | -------------------- |
+| Movement          | Touch and drag       |
+| Shooting          | Automatic            |
+| Pause             | In-game pause button |
+| Keyboard movement | WASD or arrow keys   |
+| Keyboard pause    | P or Esc             |
 
-## Documentation
+## Getting Started
 
-- [docs/TEAM_GUIDE.md](docs/TEAM_GUIDE.md): what each of the five members owns, and how to defend it
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): class and navigation diagrams, the game loop, screen fitting
-- [docs/LAB_MAPPING.md](docs/LAB_MAPPING.md): which CS526 lab concepts are used, and where
-- [docs/TESTING_REPORT.md](docs/TESTING_REPORT.md): what was tested, how, and what is still open
-- [docs/REPORT_ALIGNMENT.md](docs/REPORT_ALIGNMENT.md): what the written project report must say now
-- [docs/AUDIT_AND_DESIGN.md](docs/AUDIT_AND_DESIGN.md): review of version 2.9, asset inventory, game research, design decisions
-- [docs/ASSETS_AND_LICENSES.md](docs/ASSETS_AND_LICENSES.md): where every image, sound and font comes from
+### Requirements
+
+- Android Studio
+- Android SDK 37
+- Android 7.0 or later
+- Android device or emulator
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/xcsi/Gundam-Space-Defense.git
+```
+
+1. Open the project in Android Studio.
+2. Wait for Gradle synchronization.
+3. Connect an Android device or launch an emulator.
+4. Build and run the application.
+5. Start your first mission.
+
+## Built With
+
+| Technology        | Purpose                        |
+| ----------------- | ------------------------------ |
+| Java              | Application and gameplay logic |
+| XML               | User interface design          |
+| Android Canvas    | Real-time 2D rendering         |
+| Room / SQLite     | Local database                 |
+| RecyclerView      | Leaderboard                    |
+| SharedPreferences | Game settings                  |
+| Android Intents   | Screen navigation              |
+| Gradle            | Build management               |
+| JUnit             | Unit testing                   |
+
+## Behind the Game
+
+Gundam is built using native Android technologies without relying on external game engines.
+
+The game engine manages movement, enemies, collisions, projectiles, scoring, and level progression. Rendering, audio, interfaces, and database operations are organized into separate components.
+
+## Project Structure
+
+```text
+Gundam-Space-Defense/
+├── app/
+│   └── src/
+│       ├── main/
+│       │   ├── java/
+│       │   ├── res/
+│       │   └── AndroidManifest.xml
+│       └── test/
+├── gradle/
+├── original_assets/
+├── tools/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
+
+## Game Inspiration
+
+Inspired by classic and modern arcade shooters:
+
+- Galaga
+- Space Invaders
+- Sky Force Reloaded
+- Galaxy Attack: Alien Shooter
+- 1945 Air Force
+
+## Asset Credits
+
+Space-shooter graphics and fonts are based on Kenney's Space Shooter Redux asset collection.
+
+- **Creator:** Kenney
+- **Website:** https://www.kenney.nl/
+- **License:** Creative Commons Zero (CC0)
+
+## Feedback
+
+Suggestions, bug reports, and gameplay feedback are welcome through GitHub Issues.
+
+---
+
+**The next wave is waiting. How long can you survive?**
