@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 8.1+: draw behind the camera cut-out; content is kept clear with insets. -->
+    <style name="Theme.Gundam" parent="Theme.Gundam.Base">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

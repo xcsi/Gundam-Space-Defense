@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phones in landscape have little height: keep everything compact. -->
+    <dimen name="title_size">40sp</dimen>
+    <dimen name="hero_ship_width">120dp</dimen>
+    <dimen name="hero_ship_height">93dp</dimen>
+    <dimen name="play_button_height">58dp</dimen>
+    <dimen name="menu_button_height">44dp</dimen>
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gundam</string>
+    <string name="title_main">GUNDAM</string>
+    <string name="title_sub">SPACE DEFENSE</string>
+    <string name="play">PLAY</string>
+    <string name="leaderboard">LEADERBOARD</string>
+    <string name="settings">SETTINGS</string>
+    <string name="how_to_play">HOW TO PLAY</string>
+    <string name="best_score_label">BEST</string>
+    <string name="back">Back</string>
+    <string name="version_label">v3.0 · CS526</string>
+
+    <!-- Pilot name dialog -->
+    <string name="dialog_pilot_title">PILOT CALL SIGN</string>
+    <string name="dialog_pilot_hint">Enter your name</string>
+    <string name="dialog_difficulty">DIFFICULTY</string>
+    <string name="launch">LAUNCH</string>
+    <string name="cancel">CANCEL</string>
+    <string name="default_pilot">PILOT</string>
+
+    <!-- Difficulty -->
+    <string name="easy">EASY</string>
+    <string name="normal">NORMAL</string>
+    <string name="hard">HARD</string>
+
+    <!-- Game -->
+    <string name="pause">Pause</string>
+    <string name="paused">PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="sound_on">SOUND: ON</string>
+    <string name="sound_off">SOUND: OFF</string>
+    <string name="headphones_paused">Headphones disconnected, game paused</string>
+    <string name="hud_score">SCORE</string>
+    <string name="hud_level">LEVEL %1$d</string>
+    <string name="hud_wave">WAVE %1$d/%2$d</string>
+    <string name="banner_level">LEVEL %1$d</string>
+    <string name="banner_level_tip_1">Drag anywhere to fly · you fire automatically</string>
+    <string name="banner_level_tip">Get ready, pilot</string>
+    <string name="banner_boss_level">Mothership approaching at the end of this level</string>
+    <string name="banner_clear">SECTOR CLEAR</string>
+    <string name="banner_clear_sub">Bonus +%1$d · collect the supply capsule</string>
+    <string name="banner_boss">WARNING</string>
+    <string name="banner_boss_sub">MOTHERSHIP INBOUND</string>
+    <string name="hud_shield">SHIELD</string>
+    <string name="hud_rapid">RAPID FIRE</string>
+    <string name="hud_combo">COMBO ×%1$d</string>
+    <string name="hud_boss">MOTHERSHIP</string>
+
+    <!-- Game over -->
+    <string name="game_over">GAME OVER</string>
+    <string name="final_score">FINAL SCORE</string>
+    <string name="new_best">NEW BEST SCORE!</string>
+    <string name="stat_level">LEVEL</string>
+    <string name="stat_kills">KILLS</string>
+    <string name="stat_combo">BEST COMBO</string>
+    <string name="stat_time">TIME</string>
+    <string name="stat_best">BEST</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="share_score">SHARE</string>
+    <string name="share_text">I scored %1$d points and reached level %2$d on %3$s in Gundam: Space Defense!</string>
+    <string name="share_chooser">Share your score</string>
+    <string name="saved_record">Saved to leaderboard</string>
+    <string name="save_failed">Could not save this result</string>
+
+    <!-- Settings -->
+    <string name="settings_difficulty">Difficulty</string>
+    <string name="settings_difficulty_hint">Used the next time you press PLAY.</string>
+    <string name="settings_sound">Sound effects</string>
+    <string name="settings_volume">Volume</string>
+    <string name="settings_vibration">Vibration on hit</string>
+    <string name="settings_effects">Reduced visual effects</string>
+    <string name="settings_effects_hint">No screen shake or flashes, fewer particles.</string>
+    <string name="settings_sensitivity">Touch sensitivity</string>
+    <string name="settings_sensitivity_value">%1$.1f×</string>
+    <string name="settings_sensitivity_hint">How far the ship moves for each centimetre your finger moves.</string>
+    <string name="settings_audio_header">AUDIO</string>
+    <string name="settings_game_header">GAMEPLAY</string>
+    <string name="settings_controls_header">CONTROLS</string>
+
+    <!-- Help -->
+    <string name="help_tab_controls">CONTROLS</string>
+    <string name="help_tab_enemies">ENEMIES</string>
+    <string name="help_tab_pickups">PICKUPS</string>
+    <string name="help_tab_scoring">LEVELS</string>
+    <string name="help_move_title">Drag to fly</string>
+    <string name="help_move_body">Touch anywhere and slide. The ship copies your finger\'s movement, so your finger never hides it. Works in every direction.</string>
+    <string name="help_fire_title">Automatic fire</string>
+    <string name="help_fire_body">Your cannon fires straight up on its own. Line up under enemies.</string>
+    <string name="help_pause_title">Pause any time</string>
+    <string name="help_pause_body">Tap the pause button. The game also pauses by itself when you leave the app.</string>
+    <string name="help_keys_title">Emulator keys</string>
+    <string name="help_keys_body">Arrow keys or WASD move, P or Esc pauses.</string>
+    <string name="help_drone_title">Drone · 10–20 pts</string>
+    <string name="help_drone_body">Flies straight, weaves, or dives diagonally. Later they arrive in rows and V formations. From level 5 some fire one shot; they glow red first.</string>
+    <string name="help_side_title">Flank attack</string>
+    <string name="help_side_body">Red arrows on a screen edge warn you 1.5 s before drones cross the top half.</string>
+    <string name="help_hunter_title">Hunter · 25 pts</string>
+    <string name="help_hunter_body">Red drone that drifts towards you. Shoot it early. Appears from level 5 (level 3 on Hard).</string>
+    <string name="help_gunship_title">Gunship · 40 pts</string>
+    <string name="help_gunship_body">Stops near the top and fires at you. It glows red just before each shot. Takes 3 hits. More of them from level 5.</string>
+    <string name="help_boss_title">Mothership · 500 pts</string>
+    <string name="help_boss_body">Ends every 4th level. Fires fans of bullets; slip through the gaps.</string>
+    <string name="help_health_title">Hull repair</string>
+    <string name="help_health_body">Restores one hull point. Only drops when you are damaged.</string>
+    <string name="help_shield_title">Shield</string>
+    <string name="help_shield_body">Blocks every hit for a few seconds. The HUD shows the time left.</string>
+    <string name="help_rapid_title">Rapid fire</string>
+    <string name="help_rapid_body">Twin cannons that fire twice as fast for a few seconds.</string>
+    <string name="help_damage_title">Taking damage</string>
+    <string name="help_damage_body">Each hit costs one hull point, and so does every enemy that slips past the bottom of the screen. Your ship flashes and cannot be hit again for 1.8 s.</string>
+    <string name="help_levels_title">Levels are waves, not points</string>
+    <string name="help_levels_body">Each level is a fixed number of enemy waves. Clear the last wave to finish the level. A level lasts about 45–60 seconds.</string>
+    <string name="help_combo_title">Combos</string>
+    <string name="help_combo_body">Destroy enemies quickly one after another: 3 in a row doubles points, 6 in a row triples them. Combos only change your score.</string>
+    <string name="help_bonus_title">Level bonus</string>
+    <string name="help_bonus_body">Clearing a level gives 100 × level points, plus 250 if you took no damage.</string>
+    <string name="help_supply_title">Supply between levels</string>
+    <string name="help_supply_body">A capsule drops after every level: hull repair if you are damaged, otherwise a shield.</string>
+
+    <!-- Leaderboard -->
+    <string name="filter_all">ALL</string>
+    <string name="filter_label">FILTER: %1$s</string>
+    <string name="leaderboard_empty_title">No flights recorded yet</string>
+    <string name="leaderboard_empty_body">Finish a game and your score will appear here.</string>
+    <string name="record_details">Level %1$d · %2$s · %3$s</string>
+    <string name="menu_share_record">Share this score</string>
+    <string name="menu_delete_record">Delete this record</string>
+    <string name="delete_title">Delete record?</string>
+    <string name="delete_message">%1$s · %2$d points will be removed from this device.</string>
+    <string name="delete">DELETE</string>
+    <string name="record_deleted">Record deleted</string>
+    <string name="leaderboard_hint">Long-press a score to share or delete it.</string>
+</resources>

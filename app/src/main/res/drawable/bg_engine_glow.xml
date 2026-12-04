@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Engine exhaust under the menu ship; its height pulses with an animator. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <gradient android:type="radial" android:gradientRadius="50%p" android:startColor="#FFFFE7A6" android:centerColor="#CCFFB43D" android:endColor="#00FF8A1F" />
+</shape>

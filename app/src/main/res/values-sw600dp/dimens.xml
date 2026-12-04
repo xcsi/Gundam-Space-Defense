@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablets: the same layouts, scaled up so they do not look empty. -->
+    <dimen name="title_size">80sp</dimen>
+    <dimen name="subtitle_size">20sp</dimen>
+    <dimen name="hero_ship_width">230dp</dimen>
+    <dimen name="hero_ship_height">178dp</dimen>
+    <dimen name="menu_width">380dp</dimen>
+    <dimen name="play_button_height">84dp</dimen>
+    <dimen name="menu_button_height">64dp</dimen>
+    <dimen name="button_text">20sp</dimen>
+    <dimen name="play_text">30sp</dimen>
+    <dimen name="screen_padding">40dp</dimen>
+    <dimen name="content_max_width">640dp</dimen>
+    <dimen name="heading_size">30sp</dimen>
+    <dimen name="body_size">18sp</dimen>
+    <dimen name="score_big">64sp</dimen>
+</resources>

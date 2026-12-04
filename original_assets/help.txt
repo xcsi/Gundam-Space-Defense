@@ -1,0 +1,19 @@
+Welcome to Ultimate Space Shooter game.
+This game is a project for ICS 201 (Java II).
+
+The aim of the game is to destroy enemie's spaceShips. You can move
+using WASD keys and you can point and shoot using the mouse.
+
+The is three levels of difficulty:
+    1- Easy: 10 sets of waves each have 4 ships
+    2- Hard: 10 sets of waves each have 8 ships and the enemy is a bit faster
+    3- Infinite: The enemy is faster and each time you kill a ship a
+            new one will appear
+
+Cridits:
+Thanks to Moayad Alnammi the course instructor for providing 
+      GameEngine class
+Thanks to Kenney (www.kenney.nl) for the game assets (Graphices,
+      Fonts)
+
+Designed By Ali AlBarrak

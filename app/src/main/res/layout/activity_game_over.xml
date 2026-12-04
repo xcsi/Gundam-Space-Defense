@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_space">
+
+    <com.example.gundam.StarfieldView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_vignette" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <TextView
+                style="@style/Text.Display"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:shadowColor="#FF5A1810"
+                android:shadowDy="5"
+                android:shadowRadius="1"
+                android:text="@string/game_over"
+                android:textColor="@color/danger"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/text_pilot"
+                style="@style/Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textSize="14sp"
+                tools:text="PILOT ACE · NORMAL" />
+
+            <LinearLayout
+                style="@style/Panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    style="@style/Text.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/final_score" />
+
+                <TextView
+                    android:id="@+id/text_score"
+                    style="@style/Text.Display"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/amber"
+                    android:textSize="@dimen/score_big"
+                    tools:text="12340" />
+
+                <TextView
+                    android:id="@+id/text_new_best"
+                    style="@style/Text.Display"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/new_best"
+                    android:textColor="@color/hull_green"
+                    android:textSize="14sp"
+                    android:visibility="gone" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:columnCount="2"
+                    android:useDefaultMargins="false">
+
+                    <include
+                        android:id="@+id/stat_level"
+                        layout="@layout/item_stat" />
+
+                    <include
+                        android:id="@+id/stat_best"
+                        layout="@layout/item_stat" />
+
+                    <include
+                        android:id="@+id/stat_kills"
+                        layout="@layout/item_stat" />
+
+                    <include
+                        android:id="@+id/stat_combo"
+                        layout="@layout/item_stat" />
+
+                    <include
+                        android:id="@+id/stat_time"
+                        layout="@layout/item_stat" />
+                </GridLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/button_play_again"
+                style="@style/Button.Arcade.Primary"
+                android:layout_width="@dimen/menu_width"
+                android:layout_height="@dimen/play_button_height"
+                android:layout_marginTop="24dp"
+                android:text="@string/play_again"
+                android:textSize="20sp" />
+
+            <LinearLayout
+                android:layout_width="@dimen/menu_width"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/button_share"
+                    style="@style/Button.Arcade"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/menu_button_height"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:text="@string/share_score"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/button_menu"
+                    style="@style/Button.Arcade"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/menu_button_height"
+                    android:layout_marginStart="5dp"
+                    android:layout_weight="1"
+                    android:paddingStart="6dp"
+                    android:paddingEnd="6dp"
+                    android:text="@string/main_menu"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/button_leaderboard"
+                style="@style/Button.Arcade"
+                android:layout_width="@dimen/menu_width"
+                android:layout_height="@dimen/menu_button_height"
+                android:layout_marginTop="10dp"
+                android:text="@string/leaderboard"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

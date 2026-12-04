@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- No ActionBar anywhere: every screen draws its own arcade header. -->
+    <style name="Theme.Gundam.Base" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/ship_blue</item>
+        <item name="colorPrimaryDark">@color/space_deep</item>
+        <item name="colorAccent">@color/amber</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/amber</item>
+        <item name="android:windowBackground">@color/space_deep</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="alertDialogTheme">@style/Theme.Gundam.Dialog</item>
+    </style>
+
+    <style name="Theme.Gundam" parent="Theme.Gundam.Base" />
+
+    <style name="Theme.Gundam.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="colorAccent">@color/amber</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/amber</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogButton.Secondary</item>
+    </style>
+
+    <style name="DialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/amber</item>
+        <item name="android:fontFamily">@font/kenvector_future</item>
+    </style>
+
+    <style name="DialogButton.Secondary">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+</resources>

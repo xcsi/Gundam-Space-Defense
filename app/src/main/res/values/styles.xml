@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Display font (Kenney "Future") only for short, uppercase labels. -->
+    <style name="Text.Display" parent="">
+        <item name="android:fontFamily">@font/kenvector_future</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Heading" parent="Text.Display">
+        <item name="android:textSize">@dimen/heading_size</item>
+        <item name="android:textColor">@color/amber</item>
+    </style>
+
+    <style name="Text.Label" parent="Text.Display">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <!-- Readable system font for sentences. -->
+    <style name="Text.Body" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/body_size</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="Text.ItemTitle" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="Button.Arcade" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/btn_secondary</item>
+        <item name="android:fontFamily">@font/kenvector_future</item>
+        <item name="android:textSize">@dimen/button_text</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:minHeight">@dimen/menu_button_height</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:soundEffectsEnabled">false</item>
+    </style>
+
+    <style name="Button.Arcade.Primary">
+        <item name="android:background">@drawable/btn_primary</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+    <style name="Button.Arcade.Danger">
+        <item name="android:background">@drawable/btn_danger</item>
+    </style>
+
+    <style name="IconButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/btn_icon</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:soundEffectsEnabled">false</item>
+    </style>
+
+    <style name="Panel" parent="">
+        <item name="android:background">@drawable/bg_panel</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="Segment" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_segment</item>
+        <item name="android:button">@null</item>
+        <item name="buttonCompat">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/kenvector_future</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

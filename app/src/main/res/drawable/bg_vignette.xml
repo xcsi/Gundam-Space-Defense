@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Darkens the screen edges so the title and buttons stand out from the stars. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:type="radial" android:gradientRadius="75%p"
+        android:centerY="0.42" android:startColor="#00070B1A" android:centerColor="#40070B1A" android:endColor="#E6070B1A" />
+</shape>
